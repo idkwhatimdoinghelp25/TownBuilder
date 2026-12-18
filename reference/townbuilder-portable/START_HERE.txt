@@ -1,0 +1,116 @@
+> Historical source documentation, retained for reference. For this nine-tool distribution, root installation instructions and each tool's LATEST_STATE_NOTES.md override old filenames/status claims. Not new runtime validation.
+
+TOWNBUILDER 0.5.6 — FINAL RELEASE BUNDLE
+Released 25 November 2026
+
+START HERE
+==========
+This is the complete portable Blender tool, not a patch or a map-data pack.
+The Python script is byte-for-byte identical to the 0.5.6 build the user
+reported generating maps successfully at two different coordinate sets.
+No generator, geometry, material or export logic was changed for this bundle.
+Some internal messages still say TEST/development. Those are retained labels
+in the frozen source, not a different version you need to download.
+
+READING ORDER
+1. This file: install, setup and generate.
+2. EXPORT_GUIDE.md: Blender -> FBX -> ksEditor -> KN5 -> corrected ZIP -> AC.
+3. TROUBLESHOOTING.md: use if a step fails; do not click through export errors.
+4. RELEASE_NOTES.md: scope, known limitations and sharing/data-source notes.
+5. VALIDATION.json and SHA256SUMS.txt: provenance and integrity evidence.
+
+YOU NEED
+- Blender. The user reported using Blender 5.2.2 LTS; this is not a promise
+  that all older/newer Blender versions work. The script uses Blender's
+  bundled Python and numpy; no new pip install is required by this release.
+- Internet for new geographic data; enough free RAM and disk for the area.
+- For the final conversion: Windows, the ORIGINAL Assetto Corsa, its SDK's
+  ksEditor.exe, and Content Manager for the installation/test workflow.
+- Unity is not part of this tool's export route. It is not for ACC or EVO.
+- No Blender, game, SDK, editor binaries or downloaded geographic data are
+  included. Access to any required third-party tools/data is your responsibility.
+
+1. EXTRACT AND OPEN
+-------------------
+Keep your earlier working versions, Blender files and downloaded data.
+Download TownBuilder_056_FINAL.zip and choose Extract All in Windows.
+Do not run the Python file from inside the compressed ZIP.
+Save any Blender work and restart Blender when switching tool versions.
+Open Blender -> Scripting workspace -> Text Editor -> Open.
+Open townbuilder_standalone.py from the extracted release folder.
+Click Run Script. Return to a 3D Viewport and press N to open the sidebar.
+Select the TownBuilder tab. Its panels should identify version 0.5.6.
+This is a script-run tool; do not install it as a zipped Blender add-on.
+
+2. SET UP THIS PC ONCE
+---------------------
+In TownBuilder 0.5.6 — This PC Setup:
+- Output / source cache root: choose a writable folder with enough space.
+  Use your EXISTING root if you want to reuse the completed source downloads.
+- ksEditor.exe: browse to the actual editor in your Assetto Corsa installation,
+  normally under sdk/editor/ksEditor.exe. Steam libraries can be on any drive.
+  Leave blank if you only want to generate in Blender for now.
+- Click Save PC Settings. Paths live in this Blender user profile, not in this
+  shareable release folder. Each friend sets their own paths on their PC.
+
+3. GENERATE A LOCATION
+----------------------
+In TownBuilder 0.5.6 — Generate:
+- Location / coordinates: paste a town query, decimal latitude,longitude,
+  or DMS coordinates copied from Google Maps. Latitude goes first.
+  South latitude and west longitude are negative in decimal notation.
+- Project name (optional): use a simple recognisable name, or leave blank
+  to let the tool resolve a name. A name does not determine data coverage.
+- Half extent (m): start at 800. This means a 1600 m x 1600 m area.
+  Double the half extent means FOUR times the area, not twice the area.
+- Leave Allow mixed-detail terrain fallback OFF for strict terrain detail.
+- Leave other settings at their defaults for your first successful build.
+  The default uses generated ground materials, not a photographic floor.
+- Click Generate From Source Data. Let downloads and processing finish.
+  A temporarily busy Blender window is not by itself proof of a crash.
+
+Success creates a location-named Blender scene/file and reports under your
+chosen output root. Look at RESULT.txt and the generated map before exporting.
+The source imagery helps infer materials and features; this is not a
+photogrammetry reconstruction and houses are not real photo-textured models.
+
+Coverage varies by location. Queensland imagery is the primary route;
+OpenAerialMap is a sparse fallback, not guaranteed worldwide imagery.
+Terrain/building/road data must also be available. No manual city-data pack
+is required, and the tested coordinates are not hardcoded into generation.
+
+4. EXPORT: FOLLOW THIS EXACT ORDER
+----------------------------------
+Do this in the GENERATED MAP scene, in Object Mode:
+  1) Ground bake size = 2048 for the first export.
+  2) Prepare AC Source Package.
+  3) Open the NEW package's source/town.fbx in ksEditor.
+  4) Inspect materials, diffuse textures and upright orientation.
+  5) Save town.kn5 at the EXACT path in that package's READ_ME_FIRST.txt.
+  6) Return to Blender -> Build Metres-Corrected Install ZIP.
+  7) Install ONLY the ZIP inside that package's new CORRECTED_* folder.
+  8) In Content Manager: Practice, one car, no AI. Check spawn and scale.
+
+Read EXPORT_GUIDE.md before step 2. The instructions explain the folder
+layout and intentional intermediate scale; skipping the final correction
+or saving the KN5 in an older package is a common source of confusion.
+Do NOT use a generic/manual FBX export as a replacement for this workflow.
+
+THREE RULES THAT PREVENT MOST KN5 MESS
+-------------------------------------
+1. Keep town.fbx, town.fbx.ini and the texture folder together in source/.
+2. Do not manually scale the FBX/KN5; let Build Metres-Corrected Install ZIP
+   validate and correct the expected intermediate model.
+3. Never install INSTALL_AFTER_KN5 directly. Despite its historical name,
+   it contains the UNCORRECTED intermediate model. Install the corrected ZIP.
+
+FINAL RELEASE DOES NOT MEAN EVERY NEW MAP IS GAME-VALIDATED
+---------------------------------------------------------
+Two locations were user-reported successful in Blender on 25 Nov 2026.
+The older 0.4.7 foundation was user-reported working in Assetto Corsa.
+That is not a report of a full 0.5.6 export/game test at every location.
+Each new map still needs the editor checks and a short in-game drive.
+Known water and general bridge limitations remain: see RELEASE_NOTES.md.
+
+If a source or export fails, preserve the files and check TROUBLESHOOTING.md.
+Do not delete your cache, bypass safety checks or accept a half-exported KN5.

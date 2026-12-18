@@ -1,0 +1,366 @@
+{
+  "distribution": "TownBuilder_Master_1.5.1_Nine_Tools_PREVIEW",
+  "date": "2026-12-18",
+  "tools": [
+    {
+      "number": "01",
+      "tool": "TownBuilder Main",
+      "version": "1.5.1",
+      "module": "townbuilder_main",
+      "installer": "01_TownBuilder_Main_1.5.1.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-master:v8",
+      "original_installer_sha256": "77b7351adbe02b624cb8e6235dd156002c8a469799f739a091deb4fbc8f469be",
+      "distributed_installer_sha256": "96e13408b6c2f71d0c3db5713f481c3780265f22adec924d1384a1b74d0fe641",
+      "python_sha256": {
+        "townbuilder_main/__init__.py": "fac7679e7e49dd17dcf324849fc42c10e706515c5268c9197327ebba4aebbf5a",
+        "townbuilder_main/townbuilder_standalone.py": "aae9d09bf8d8843f41ce515c5308d749af826c09457c500fe8913da6bfbdeb03"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Main 1.5.1 (frozen 0.5.6 engine)",
+        "author": "TownBuilder Tools",
+        "version": [
+          1,
+          5,
+          1
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > TownBuilder",
+        "category": "Object",
+        "description": "Installable wrapper for the preserved TownBuilder generator and AC exporter"
+      },
+      "latest_state_notes": "townbuilder_main/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "02",
+      "tool": "Street Sign Tool / Streetside",
+      "version": "0.2.2",
+      "module": "townbuilder_streetside",
+      "installer": "02_Street_Sign_Tool_0.2.2.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-streetside-validation:v3",
+      "original_installer_sha256": "11fdf1b485858864ce4c4f48863f83e2372ef46bdc0a3ecfea132bc031fb9bc1",
+      "distributed_installer_sha256": "65c28b09535a4c056177a54297c831be39c64784e09058e67573668bee6d5fe7",
+      "python_sha256": {
+        "townbuilder_streetside/__init__.py": "fae0fd6c5b65f9cb9e74590dd44f4415bf7f1475e76e90c3f13d09471cb4d7aa",
+        "townbuilder_streetside/core.py": "f37be7f26587a121ec719f07616dcdd231b4c0b74b9fd418c8f24950f8cd4421"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Streetside (separate companion)",
+        "author": "TownBuilder Streetside",
+        "version": [
+          0,
+          2,
+          2
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > Streetside",
+        "description": "Whole-map OSM signs and static lights for TownBuilder 0.5.6",
+        "category": "Object"
+      },
+      "latest_state_notes": "townbuilder_streetside/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "03",
+      "tool": "STOP / GIVE WAY Tool",
+      "version": "0.1.4",
+      "module": "townbuilder_stop_give_way",
+      "installer": "03_Stop_Give_Way_Tool_0.1.4.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-stop-give-way-validation:v4",
+      "original_installer_sha256": "cd3733dcc8d457064401137b8779496aeed13ebe0ad52302a3d8cdd1e541f9d9",
+      "distributed_installer_sha256": "626ad66a5bbb4ab91a1e98c6a6f09e2c8188df5d3c5aa738fdacca38f45f1d3b",
+      "python_sha256": {
+        "townbuilder_stop_give_way/__init__.py": "ffd6ad88178d701359a4b93f48ace6b48560134ce2c404a2449388ebd57a86b5",
+        "townbuilder_stop_give_way/core.py": "5aa2fa653d3ff8ab65aac3ebd7cf5b23ac6892f84ce786e3a453ae239e53e931",
+        "townbuilder_stop_give_way/surfaces.py": "589caa98792726e62187efdaab9b29afc5de4a793a556aab488dcd0e5b2b7ea1"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder STOP & GIVE WAY MAP (independent)",
+        "author": "TownBuilder Tools",
+        "version": [
+          0,
+          1,
+          4
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > STOP Give Way",
+        "category": "Object",
+        "description": "Mapped STOP/GIVE WAY mesh scenery; separate preview and guarded export approval"
+      },
+      "latest_state_notes": "townbuilder_stop_give_way/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "04",
+      "tool": "Traffic Light Tool",
+      "version": "0.1.0",
+      "module": "townbuilder_traffic_lights",
+      "installer": "04_Traffic_Light_Tool_0.1.0.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-traffic-lights-validation:v0",
+      "original_installer_sha256": "3f3dfc99efb67b1b2082ac11bde0ddb0c603e6b059911b254d64195cedadb7ed",
+      "distributed_installer_sha256": "fe27e6d60c3d99f719eb36f72aa459664f9a161c75eea2ca4e3e01bfe16a97b1",
+      "python_sha256": {
+        "townbuilder_traffic_lights/__init__.py": "8967112c301aacd37da0d3fffd01adc4dbf4d4230fea0abf8795783b7e4311c1",
+        "townbuilder_traffic_lights/core.py": "b30e5ba91a7146594cd954c0de8e900634dd525b2dc41a7cc7df2d4b786a4cb9",
+        "townbuilder_traffic_lights/geometry.py": "31022c62f4343151d399531d5d8d872f8b66fe45d0352c8546f3fa84813b7b79",
+        "townbuilder_traffic_lights/surfaces.py": "51745f3ddd587fe53e14fa7cb6d4ccc5926ed0a3a3469ebc33b74e1df9360c91"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Traffic Light Tool (independent)",
+        "author": "TownBuilder Tools",
+        "version": [
+          0,
+          1,
+          0
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > Traffic Lights",
+        "category": "Object",
+        "description": "Whole-map mapped traffic-light sets; editable preview and explicit export approval"
+      },
+      "latest_state_notes": "townbuilder_traffic_lights/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "05",
+      "tool": "Named Buildings Gap Filler / Named Places",
+      "version": "0.2 TEST",
+      "module": "townbuilder_named_places",
+      "installer": "05_Named_Buildings_Gap_Filler_0.2_TEST.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-named-places-preview-validation:v2",
+      "original_installer_sha256": "7cf0f871830ac46080241aee8c957b5014ae2b4af4e960a2d598fe37fcec9916",
+      "distributed_installer_sha256": "c160d03ce4dd7fd545fa728c419120f5d59223e2d75dd26d04472ab237d161f2",
+      "python_sha256": {
+        "townbuilder_named_places/__init__.py": "8577306830c1b861545acdb3319d244995f4bb494155e8dd0d769d8c414eafba",
+        "townbuilder_named_places/acquisition.py": "46ca2bb301f889f3fb2d02c2035bb6e480a744da7d9bbc6bb8465fa90f0edd4c",
+        "townbuilder_named_places/blender_ui.py": "1494dbae5c2ec7bb3b667d4d715aed1a0c6854285b2dc02fa9b29428644a0aab",
+        "townbuilder_named_places/context.py": "820f008abc3dfd5925c01ab10395fdfa0116879bd9c7637f487f9e2824d5653d",
+        "townbuilder_named_places/core.py": "7c6488574f6aad710773fc82fcdde144ec821e1209ba4a4e3c34772790d10e4c",
+        "townbuilder_named_places/gap_scene.py": "03797a637b28c0fc1576c3af26b17c72acc6d9467bec9c87918847941402e000",
+        "townbuilder_named_places/gaps.py": "404aa092eed85563179758101563a3912054fb2b3bb99b3f285ca6ecfd3f9dc5",
+        "townbuilder_named_places/lifecycle.py": "607dae7e914231ccc2612062f0b51ddbb302ad7a80a31425fa8dea2cc2efa30f",
+        "townbuilder_named_places/matching.py": "29cd63a31abaadb7bed01f1e1d628a9ed935d3902fb417d77168ccb86037e80f",
+        "townbuilder_named_places/presentation.py": "c91f102275ec93c3c126dd501f42d821f9d92b6d23249383af03ed517d0ce061"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Named Buildings \u2014 Gap Filler",
+        "author": "TownBuilder Tools",
+        "version": [
+          0,
+          2,
+          0
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > Named Places",
+        "description": "Whole-map named-building infill preview, inferred shop strips and explicit export approval. Never replaces original buildings. TEST BUILD.",
+        "category": "Object"
+      },
+      "latest_state_notes": "townbuilder_named_places/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "06",
+      "tool": "Missing Buildings Name Fill",
+      "version": "0.3.0 PREVIEW",
+      "module": "townbuilder_missing_buildings",
+      "installer": "06_Missing_Buildings_Name_Fill_0.3.0_PREVIEW.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-missing-buildings-additive-preview:v2",
+      "original_installer_sha256": "32838475332fc68adb1ce7ff219bd3475ced7ce5cb195a6d847285af20ce7e2b",
+      "distributed_installer_sha256": "35da246800ebaa8e8499eaec9dc919371bc7fe8f3d936c373c30d62a36d6b785",
+      "python_sha256": {
+        "townbuilder_missing_buildings/__init__.py": "57d04d66f1ad784c8649eac21e2247e1c107a47008cc2dd7eaa5bcb87fa56b25",
+        "townbuilder_missing_buildings/acquisition.py": "46ca2bb301f889f3fb2d02c2035bb6e480a744da7d9bbc6bb8465fa90f0edd4c",
+        "townbuilder_missing_buildings/blender_ui.py": "40207f00272c8498a3a1194b0cbcf33527d7f6aeffe610c3d62cfe5110968a37",
+        "townbuilder_missing_buildings/context.py": "820f008abc3dfd5925c01ab10395fdfa0116879bd9c7637f487f9e2824d5653d",
+        "townbuilder_missing_buildings/core.py": "7c6488574f6aad710773fc82fcdde144ec821e1209ba4a4e3c34772790d10e4c",
+        "townbuilder_missing_buildings/difference.py": "2c19fdfcd8f58742f9f342ee579f723d6cc29e57635d51ec784b8ab8f5e9a11a",
+        "townbuilder_missing_buildings/matching.py": "29cd63a31abaadb7bed01f1e1d628a9ed935d3902fb417d77168ccb86037e80f",
+        "townbuilder_missing_buildings/microsoft.py": "cc21e96fb54f0d640fc8e7748befc07e0c95faa70994b7a5e19e32b0417f41b4",
+        "townbuilder_missing_buildings/namefill.py": "014cb6f448a510d667e5400d75fce17760f7d0e1d79eb47c47746f248cf11786",
+        "townbuilder_missing_buildings/planner.py": "6739d0d31322b73e746ef054c7f75d30e14c145b5f9f2c7ed38504110e1d7180",
+        "townbuilder_missing_buildings/presentation.py": "c91f102275ec93c3c126dd501f42d821f9d92b6d23249383af03ed517d0ce061",
+        "townbuilder_missing_buildings/recovery.py": "d506ef0cb7a032e5e61b88ced0e4e15c200a246af2e36e37d1e0797b42cedebc"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Missing Buildings \u2014 Additive Preview",
+        "author": "TownBuilder Tools",
+        "version": [
+          0,
+          3,
+          0
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > Missing Buildings",
+        "description": "Coordinate-driven missing-footprint audit and additive placeholder preview. No export changes.",
+        "category": "Object"
+      },
+      "latest_state_notes": "townbuilder_missing_buildings/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [
+        "townbuilder_missing_buildings/NAMEFILL_REPLAY.json",
+        "townbuilder_missing_buildings/SOURCE_EVIDENCE.json"
+      ],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "07",
+      "tool": "Tree Fix",
+      "version": "0.2 SCENE TEST",
+      "module": "townbuilder_treefix",
+      "installer": "07_Tree_Fix_0.2_SCENE_TEST.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-tree-fix:v1",
+      "original_installer_sha256": "2e59d5046e5227e3805103e87a92c261f098ea180c82a62533ee5a191d0b9901",
+      "distributed_installer_sha256": "8e38b84b0e286520ec298befc818df75481fb338a4fd987533a969bfc11ae05b",
+      "python_sha256": {
+        "townbuilder_treefix/__init__.py": "d0847fbb25a7f779b5bc40b46d72515be883ff3e573a31dbf2d9f8e0b3d6e5b4",
+        "townbuilder_treefix/geometry.py": "956987aa86605d4a4cf8bc5d0d787325bb9ddf12f7c0ced9dd362c232f1f90de",
+        "townbuilder_treefix/scene_ops.py": "87c5bb978cb28e31bafdf8f4b30949ed19c64082bdbebd4adbda4650b47d262a"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Tree Fix 0.2 \u2014 CURRENT SCENE TEST",
+        "author": "TownBuilder / ARIA",
+        "version": [
+          0,
+          2,
+          0
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D Viewport > N > Tree Fix",
+        "description": "Visibly simplify and batch the trees in the current town scene, with Restore",
+        "category": "Object"
+      },
+      "latest_state_notes": "townbuilder_treefix/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "08",
+      "tool": "Quick Resize",
+      "version": "0.1.1 TEST",
+      "module": "townbuilder_quick_resize",
+      "installer": "08_Quick_Resize_0.1.1_TEST.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-quick-resize:v1",
+      "original_installer_sha256": "cc2de46e7fba1d82498246eb2ae2abb0c2daf8f1b36f0295cf8ab60e62f60be5",
+      "distributed_installer_sha256": "a33518e5b557e8f3eb1a05d8fb3f96c1291f252e5194633033bf8a949d37c50a",
+      "python_sha256": {
+        "townbuilder_quick_resize/__init__.py": "91c928467d415b5538f8ccec6633282651a40ec8f67954ade68239cb5aa8f733",
+        "townbuilder_quick_resize/core.py": "1bbba7b9c75a4558e43b12a71c615240c4f95ab8e9721cad7d97274919c19524"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Quick Resize 0.1.1 TEST",
+        "author": "TownBuilder Tools",
+        "version": [
+          0,
+          1,
+          1
+        ],
+        "blender": [
+          3,
+          6,
+          0
+        ],
+        "location": "View3D > N > Quick Resize",
+        "description": "Resize matching street-sign and traffic-light assemblies",
+        "category": "Object"
+      },
+      "latest_state_notes": "townbuilder_quick_resize/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    },
+    {
+      "number": "09",
+      "tool": "Road Markings",
+      "version": "0.2.2 PREVIEW TEST",
+      "module": "townbuilder_road_markings",
+      "installer": "09_Road_Markings_0.2.2_PREVIEW_TEST.zip",
+      "source_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-road-markings-preview:v3",
+      "original_installer_sha256": "36826e81b3cc144a51c663c7459b72fffcfce775d5f3ceb4c5e9cb9e1ac1c854",
+      "distributed_installer_sha256": "c9d6db25c68c0ad023d9c4d5b3926d401f1256c6bfe69810abc6846eb55fca94",
+      "python_sha256": {
+        "townbuilder_road_markings/__init__.py": "0f2603860e05eaccccb33f70c8d643f98c877e2df3025c141fcba1656c0670af",
+        "townbuilder_road_markings/placement.py": "894b5b0c0213e195e9534e0fcdf438559eb9e67f12868dcb4b4b2f77c9da5db7",
+        "townbuilder_road_markings/planner.py": "85d18857c9fbcdf58de1800c97a31f7ed8cac48ba4da3edd8c51c749820824b5",
+        "townbuilder_road_markings/source_core.py": "5aa2fa653d3ff8ab65aac3ebd7cf5b23ac6892f84ce786e3a453ae239e53e931"
+      },
+      "python_byte_identical": true,
+      "bl_info": {
+        "name": "TownBuilder Road Markings \u2014 PREVIEW TEST",
+        "author": "TownBuilder Tools",
+        "version": [
+          0,
+          2,
+          2
+        ],
+        "blender": [
+          4,
+          2,
+          0
+        ],
+        "location": "3D View > N > Road Markings",
+        "category": "Object",
+        "description": "Independent AU marking preview; explicit Accept / Deny; master unchanged"
+      },
+      "latest_state_notes": "townbuilder_road_markings/LATEST_STATE_NOTES.md",
+      "omitted_nonruntime_diagnostic_snapshots": [],
+      "zip_crc_passed": true,
+      "literal_blender_metadata_passed": true,
+      "runtime_tested_this_distribution": false
+    }
+  ]
+}

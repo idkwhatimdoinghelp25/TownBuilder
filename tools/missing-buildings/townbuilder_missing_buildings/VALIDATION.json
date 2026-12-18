@@ -1,0 +1,36 @@
+{
+  "version": "0.3.0",
+  "python_test_exit_code": 0,
+  "test_summary": "Ran 98 tests in 1.185s",
+  "test_kinds": [
+    "deterministic pure Python",
+    "static adapter contracts",
+    "simulated Blender datablocks, not bpy"
+  ],
+  "arbitrary_coordinate_origins_tested": 5,
+  "compiled_python_modules": [
+    "__init__.py",
+    "acquisition.py",
+    "blender_ui.py",
+    "context.py",
+    "core.py",
+    "difference.py",
+    "matching.py",
+    "microsoft.py",
+    "namefill.py",
+    "planner.py",
+    "presentation.py",
+    "recovery.py"
+  ],
+  "real_blender_runtime_tested": false,
+  "real_user_scene_inspected": false,
+  "live_source_acquisition_tested_this_release": false,
+  "mode": "Name-first generic estimated houses; no footprint required",
+  "diagnostics": "Copy Small Summary button; <=60KB; name-fill reports compact",
+  "source_snapshot_namefill_replay": "NAMEFILL_REPLAY.json; planning only, not actual Blender/terrain/roads",
+  "road_filter_real_scene_tested": false,
+  "source_replay_evidence": "SOURCE_EVIDENCE.json",
+  "fbx_kseditor_kn5_game_tested": false,
+  "source_scope": "Active scene name markers, or OSM fallback; not real-world completeness",
+  "export_approval_implemented": false
+}

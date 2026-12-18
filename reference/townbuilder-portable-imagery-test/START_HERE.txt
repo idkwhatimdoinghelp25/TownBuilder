@@ -1,0 +1,127 @@
+> Historical source documentation, retained for reference. For this nine-tool distribution, root installation instructions and each tool's LATEST_STATE_NOTES.md override old filenames/status claims. Not new runtime validation.
+
+TOWNBUILDER0.5.6 — INDEPENDENT IMAGERY FALLBACK / PC TEST BUILD
+
+IMPORTANT: THIS DOES NOT UNBLOCK THE CURRENT IPSWICH/GOLD COAST OUTAGE
+Queensland's primary imagery service returned HTTP502 during testing.
+The independent OpenAerialMap catalogue returned ZERO records for both
+tested1600m-wide Ipswich and Gold Coast areas. Do not regenerate those
+maps expecting this build to invent missing coverage or repair that server.
+This is a complete generator with a verified new source path, not a claim
+of universal map coverage or a completed in-game test.
+
+INSTALL / USE WHEN APPROPRIATE
+1. Keep earlier working tools and downloads; nothing needs deleting.
+2. Download and Extract All. This ZIP contains the COMPLETE single-file
+   generator, not a patch, city-data package or manually installed cache.
+3. Save any Blender work. For a clean version switch, restart Blender,
+   open Scripting, open this folder's townbuilder_standalone.py, Run Script.
+4. Check the TownBuilder panel shows0.5.6. Use your normal location,
+   project name and half extent. No new town-specific file is required.
+5. Keep the same Cache / output folder to reuse completed downloads.
+   Leave mixed-detail terrain OFF unless you deliberately accept it.
+6. Generate From Source Data. Real terrain, imagery, roads and building
+   coverage plus network/memory/disk are still required. No finished map
+   or Blender/game/editor binaries are included.
+
+WHAT CHANGED
+- Existing Queensland direct-image and tile routes remain first and are
+  unchanged. If both fail, discover OpenAerialMap records ONLINE for the
+  actual requested bounding box. No predefined town/dataset is selected.
+- A catalogue record is never proof that usable pixels exist. Check
+  per-image rights, extent, natural-colour format and declared metre detail;
+  then fetch actual GeoTIFF byte ranges and verify the real georeferencing,
+  supported image format and source validity masks before accepting it.
+- Modern advertised storage URLs tested here point to the wrong AWS
+  region. The new path uses the second public bucket explicitly advertised
+  by the same record, with its matching object key. It does NOT scrape a
+  web page, disable HTTPS checking or follow arbitrary redirects.
+- Download only needed ranges, enforcing HTTP206/exact Content-Range,
+  strong stable ETag/If-Match identity and bounded reads. Never fall back
+  silently to downloading a whole huge raster.
+- Preserve the1600x1600 output grid and requested extent. Reject coarse
+  source detail, gaps, unsupported files and out-of-bounds interpolation.
+- Reuse a completed output only for the exact same bounds/grid and with
+  matching PNG hash. Corrupt cache files remain preserved, not deleted.
+- Keep the selected source, capture date, licence/link, attribution,
+  modification notice and processing evidence with the generated scene.
+  Include imagery attribution in the AC package and corrected install ZIP.
+
+SUPPORTED NEW SOURCE SUBSET / LIMITS
+OpenAerialMap is sparse community-contributed imagery, NOT seamless global
+orthophotography. This reader accepts a conservative subset: classic TIFF,
+explicit north-up EPSG3857 metre PixelIsArea georeferencing, uint8 RGB,
+256/512 pixel tiled JPEG or DEFLATE, and matching internal1-bit DEFLATE
+validity masks. Other CRSs, BigTIFF, absent masks, unsupported encodings,
+missing rights or unsupported per-image licence labels are refused.
+Initial rights support is explicit CC-BY4.0/CC0/public-domain labels;
+CC-BY-NC, ambiguous/missing and other unsupported labels are not used.
+
+Discovery is bounded to3pages of25 records and processing to2 candidates.
+An incomplete search is reported as incomplete, not proof no data exists.
+Each source file is capped at512MiB advertised size; transfer uses64KiB
+blocks, up to32MiB /512requests and a120-second reader scheduling budget.
+All candidate processing has a180-second scheduling budget after discovery.
+One blocking socket call/CPU work can extend beyond a scheduling deadline.
+At most64source RGB tiles are processed; no detail reduction to meet limits.
+
+Coverage/mask checks refer to the selected source overview and every
+bilinear neighbour, including all its validity cells overlapping the
+requested extent. They are NOT a full-native-resolution mask guarantee,
+survey, current-capture guarantee, or proof the published georeferencing
+is ground-truth accurate. Existing Queensland image validation is unchanged.
+The underlying generator still needs other geographic sources and remains
+primarily an Australian workflow; adding this reader does not make every
+terrain/building source worldwide. Terrain is still acquired before imagery.
+
+WHAT WAS ACTUALLY TESTED
+The EXACT packaged whole independent-imagery acquisition function ran
+with an EMPTY cache and real catalogue/storage requests. It dynamically
+selected Think Digital Studios' Urrbrae Agricultural High School imagery,
+CC-BY4.0, capture September2020. A roughly65m-wide test crop produced a
+real north-up1600x1600 RGB PNG after fetching3,080,192bytes in47ranges
+from a91,443,879-byte GeoTIFF. This SMALL test validates the reader, not
+a full town-sized map or coverage at the user's requested towns.
+
+The production Blender JPEG-adapter logic was exercised against a clearly
+identified Pillow-backed Blender image-API fixture in the test environment.
+Actual Blender is NOT installed here. The shipped tool uses Blender's own
+JPEG decoder and numpy; it does not require Pillow or another new package.
+Whole-function repeat with network disabled reused the completed output.
+
+Passed: malformed/HTML/truncated raster rejection, actual sparse LiDAR
+no-data refusal, unsupported CRS/detail refusal, bounded range/length checks,
+stable source identity, deadline/URL guards, QLD-first routing, combined
+failure and corrupt-cache preservation. A real synthetic-KN5 corrected
+install ZIP retained the source attribution and licence/modification notice.
+Nine inherited helper suites passed on the final source, with documented
+fixture/change-expectation updates and no changes to original test files.
+
+An independent syntax-tree comparison proves every0.5.5 function is identical
+except build (imagery call + provenance) and prepare_ac_package (one added
+attribution-writing call). Geometry, palette, roads, bridges, terrain,
+Microsoft streaming, minimap and KN5/metres normalization are unchanged.
+NO full Blender scene, bake, FBX, ksEditor or AC drive test was performed.
+No water fix, new traffic system or bridge-detection improvement is included.
+
+DIAGNOSTICS / NEXT STEPS
+Keep completed downloads. For imagery failure share LAST_IMAGERY_ATTEMPT.json
+and LAST_DOWNLOAD.log. Successful imagery writes LAST_IMAGERY_SOURCE.json;
+a completed generation also retains IMAGERY_SOURCE.json with that build.
+A Queensland-only failure may have only the original download log.
+For current Ipswich/Gold Coast tests, wait for the Queensland imagery
+service to recover OR identify another licensed high-detail source that
+actually covers those bounds. This release does not bypass that requirement.
+
+EXPORT — ONLY AFTER SUCCESSFUL GENERATION
+Prepare AC Source Package; initially use2048 bake. Follow its READ_ME_FIRST.
+Open source/town.fbx in ksEditor and save town.kn5 at the exact specified
+INSTALL_AFTER_KN5 path. Use Build Metres-Corrected Install ZIP in Blender.
+Do not manually rescale the intentional100x intermediate or skip guards.
+Install the new CORRECTED_*056 metres ZIP via Content Manager. First test
+Practice, one car, noAI; check spawn, scale, road collision and bridge joins.
+Retain data/IMAGERY_SOURCE.json and data/IMAGERY_ATTRIBUTION.txt when sharing.
+
+This test build is stored separately from the default release. Earlier
+versions are retained. The artifact includes source/notes/validation only,
+not downloaded test imagery, private paths, credentials or source map data.

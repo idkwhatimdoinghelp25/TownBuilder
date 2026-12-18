@@ -1,0 +1,56 @@
+> Historical source documentation, retained for reference. For this nine-tool distribution, root installation instructions and each tool's LATEST_STATE_NOTES.md override old filenames/status claims. Not new runtime validation.
+
+TOWNBUILDER MASTER 1.5.1 — WINDOWS EXPORT PATH HOTFIX (TEST)
+
+INSTALL OVER MAIN 1.5
+Save your .blend first. Install 01_TownBuilder_Main_1.5.1.zip directly through
+Blender Preferences > Add-ons > Install from Disk, accepting replacement of
+the existing townbuilder_main module if prompted. Fully close and restart
+Blender afterward. Enable only TownBuilder Main 1.5.1. Do not run the original
+standalone script at the same time. No need to reinstall Tools 2-7.
+If your Blender version requires disabling Main to replace its files, save
+your work before disabling it and do not save over your working .blend while
+Main is disabled. Its startup adapter and class IDs are preserved.
+
+EXISTING FAILED EXPORT
+Reopen your saved original town .blend. Do NOT regenerate the town, prepare
+another source package, move files or repeat ksEditor solely for this fix.
+If the existing last-package pointer was saved, click Build Metres-Corrected
+Install ZIP again. The hotfix reads the existing PACKAGE_REPORT.json and KN5.
+The retry creates a fresh CORRECTED_... output; previous attempts, source KN5,
+original .blend and already-installed tracks are not modified or deleted.
+If Blender instead says Prepare an AC source package first, the last-package
+pointer was not saved: do not rebuild yet; use the recovery instruction below.
+
+RECOVER LAST-PACKAGE POINTER ONLY IF NEEDED
+In Blender's Python Console (Shift+F4), paste this exact line for the package
+reported in this conversation, then return to 3D View (Shift+F5):
+[Machine/build-specific example omitted. Use the paths and report for your own saved map/package.]
+Then click Build Metres-Corrected Install ZIP. Do not use this path for another
+project/package. No file is moved or copied by that console assignment.
+
+WHAT CHANGED
+Main installer version 1.5.1 keeps its existing townbuilder_main folder/module.
+The corrected-ZIP function uses Windows extended-length absolute paths for
+both the package root and report's KN5 path, covering folder copies, attribution
+files, KN5 read/write, minimap assets, final ZIP and repair-report operations.
+UNC paths and already-prefixed paths are supported. Non-Windows paths unchanged.
+ZIP contents keep ordinary relative names: no drive letters or \\?\ prefixes.
+No Windows settings/registry edits or global filesystem monkeypatches.
+The source-package generator, geometry, map size/units, KN5 normalization,
+startup-registration guards and Tools 2-7 are unchanged. Imagery attribution
+is preserved, not skipped. The original source artifact v7 remains available.
+
+DOWNLOADS
+The OUTER Master ZIP is a bundle: extract it, then install the numbered INNER
+ZIPs in Blender. The separate Main hotfix download is already the installable
+INNER ZIP; do not unzip it. This Master retains its original seven-tool scope;
+Quick Resize remains the separate companion published earlier, not bundled here.
+
+LIMITS
+Static and isolated filesystem tests only; no Windows/Blender/ksEditor/Assetto
+Corsa runtime is available here. A successful real-world retry is still needed.
+External tools may have their own long-path limitations. This fixes TownBuilder's
+corrected-ZIP filesystem handling; it does not change Content Manager/ksEditor.
+If the retry fails, keep the full error and do not remove attribution files.
+See TEST_RESULTS.txt and VALIDATION.json for exact checks performed.

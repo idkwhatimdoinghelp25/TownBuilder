@@ -1,0 +1,22 @@
+{
+  "master_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-master:v1",
+  "master_outer_sha256": "0ee5c3095f69ccefaf24f8ca95999e3b10902a650d9f0fcc0645718602968502",
+  "original_installer_sha256": {
+    "01_TownBuilder_Main_1.0.zip": "2f94982fd568b849a24991c59e6623b74ac4518ef6f47383cfe61936ba7a8277",
+    "02_Street_Sign_Tool_0.2.2.zip": "11fdf1b485858864ce4c4f48863f83e2372ef46bdc0a3ecfea132bc031fb9bc1",
+    "03_Stop_Give_Way_Tool_0.1.4.zip": "cd3733dcc8d457064401137b8779496aeed13ebe0ad52302a3d8cdd1e541f9d9",
+    "04_Traffic_Light_Tool_0.1.0.zip": "3f3dfc99efb67b1b2082ac11bde0ddb0c603e6b059911b254d64195cedadb7ed"
+  },
+  "frozen_engine_sha256": "1f2448823b6981e60ad84177de069429aa327142b6b81525befa9ad8b6fe9358",
+  "reference_engine_matches_master": true,
+  "vendor_artifact": "ashleyoddi847-ydcwm/assetto-corsa-tools/townbuilder-named-places-preview-validation:v1",
+  "unchanged_vendored_module_sha256": {
+    "core.py": "7c6488574f6aad710773fc82fcdde144ec821e1209ba4a4e3c34772790d10e4c",
+    "matching.py": "29cd63a31abaadb7bed01f1e1d628a9ed935d3902fb417d77168ccb86037e80f",
+    "context.py": "820f008abc3dfd5925c01ab10395fdfa0116879bd9c7637f487f9e2824d5653d",
+    "acquisition.py": "46ca2bb301f889f3fb2d02c2035bb6e480a744da7d9bbc6bb8465fa90f0edd4c",
+    "presentation.py": "c91f102275ec93c3c126dd501f42d821f9d92b6d23249383af03ed517d0ce061"
+  },
+  "master_mutations_performed": false,
+  "original_installers_distributed_in_candidate": false
+}

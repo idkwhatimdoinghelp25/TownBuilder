@@ -1,0 +1,25 @@
+> Historical source documentation, retained for reference. For this nine-tool distribution, root installation instructions and each tool's LATEST_STATE_NOTES.md override old filenames/status claims. Not new runtime validation.
+
+TOWNBUILDER MAIN 1.5 — STARTUP HOTFIX ONLY
+========================================
+Install 01_TownBuilder_Main_1.5.zip directly in Blender Preferences > Add-ons >
+Install from Disk. Do not extract the installer. This updates townbuilder_main,
+the SAME module as Main 1.0. Save work, install the update and restart Blender.
+Enable only TownBuilder Main 1.5 (0.5.6 engine; startup fix).
+If the failed enable left old classes loaded, a full restart clears that session.
+
+Fix: Blender restricts context during add-on registration; the old optional
+saved-PC-path load accessed bpy.context.scene too early. The guarded startup
+skips that read until scene access is available. A bounded timer then restores
+saved PC paths, unless this map already has tb2_output. Missing PC settings are
+nonfatal; use TownBuilder > This PC Setup > Load PC Settings if needed.
+
+Generation/export function and class definitions are unchanged. Underlying
+engine label remains 0.5.6; installer/add-on label is now Main 1.5.0 (up by .5).
+No rebuild, object removal, uninstall-data cleanup or reinstallation of other
+tools needed. Tools 2–7 and Master v6/title/bundle remain untouched.
+
+Tests: isolated original error reproduction, guarded-context tests and simulated
+adapter enable/deferred-load/disable tests. No real Blender runtime was available
+here; first enable on your Blender is the remaining runtime check. No claim of
+new generation, export or in-game validation. This ZIP fixes startup only.
